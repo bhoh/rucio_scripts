@@ -33,3 +33,10 @@ To initiate a test execution, use the following command:
 ./example_run.sh
 ```
 
+### Download all file list
+```bash
+python run_TTW_WtoQQ.py
+```
+
+
+
